@@ -1,0 +1,14 @@
+{
+  "history": [
+    {"job_id": "JOB001", "date": "2026-02-25", "duration_min": 15},
+    {"job_id": "JOB001", "date": "2026-02-26", "duration_min": 14},
+    {"job_id": "JOB001", "date": "2026-02-27", "duration_min": 16},
+    {"job_id": "JOB001", "date": "2026-02-28", "duration_min": 15},
+    {"job_id": "JOB001", "date": "2026-03-01", "duration_min": 87},
+    {"job_id": "JOB002", "date": "2026-02-25", "duration_min": 30},
+    {"job_id": "JOB002", "date": "2026-02-26", "duration_min": 32},
+    {"job_id": "JOB002", "date": "2026-02-27", "duration_min": 29},
+    {"job_id": "JOB002", "date": "2026-02-28", "duration_min": 31},
+    {"job_id": "JOB002", "date": "2026-03-01", "duration_min": 30}
+  ]
+}
